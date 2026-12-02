@@ -28,8 +28,8 @@
 <!-- Saudi Arabia Riyadh Time & Weather -->
 <div align="center">
   <h3>🌍 Saudi Arabia, Riyadh</h3>
-  <p><strong>Current Time:</strong> 06:48 PM, December 01, 2026</p>
-  <p><strong>Weather:</strong> 25.5°C, Smoky haze</p>
+  <p><strong>Current Time:</strong> 04:32 PM, December 02, 2026</p>
+  <p><strong>Weather:</strong> 28.9°C, Severe sandstorm</p>
 </div>
 
 ###
