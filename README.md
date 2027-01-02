@@ -28,8 +28,8 @@
 <!-- Saudi Arabia Riyadh Time & Weather -->
 <div align="center">
   <h3>🌍 Saudi Arabia, Riyadh</h3>
-  <p><strong>Current Time:</strong> 02:56 AM, January 02, 2027</p>
-  <p><strong>Weather:</strong> 10.9°C, Clear</p>
+  <p><strong>Current Time:</strong> 08:08 AM, January 02, 2027</p>
+  <p><strong>Weather:</strong> 10.0°C, Severe sandstorm</p>
 </div>
 
 ###
